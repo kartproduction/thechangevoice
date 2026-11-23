@@ -255,7 +255,7 @@
     <a href="https://www.youtube.com/@thechangevoice">YouTube</a>
     <a href="https://kartproduction.wixsite.com/kart">Kart Production</a>
   </div>
-  <small>&copy; 2026 The Change Voice, a Kart Production project. Content licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license noopener">CC BY-NC-ND 4.0</a>: share with credit, no changes, no commercial use.</small>
+  <small>&copy; <span class="yr" data-start="2019">2019–2026</span> The Change Voice, a Kart Production project. Content licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license noopener">CC BY-NC-ND 4.0</a>: share with credit, no changes, no commercial use.</small>
 </footer>
 
 <script>
@@ -345,5 +345,6 @@
     document.getElementById('comments').appendChild(s);
   })();
 </script>
+<script>document.querySelectorAll(".yr").forEach(function(e){var s=+e.dataset.start||2019,y=new Date().getFullYear();e.textContent=y>s?s+"–"+y:s});</script>
 </body>
 </html>
