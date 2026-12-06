@@ -20,11 +20,11 @@ A youth-driven advocacy hub working toward a more informed, more sustainable, an
 
 ## What's on the site
 
-A single page with these sections:
+A home page with these sections, plus a separate page for each blog post:
 
 - **Home:** the mission and an introduction
 - **Projects:** each campaign explained
-- **Blog:** writing on voting and civic life
+- **Blog:** writing on voting and civic life, with share buttons and (once Giscus is set up) likes and comments on each post
 - **About:** the community of young organizers behind it
 - **Contact:** email, and a mailing list you can join
 - **Kart Production:** a link to the parent studio
@@ -32,17 +32,17 @@ A single page with these sections:
 ## Get involved
 
 - Join the mailing list on the website.
-- Follow The Change Voice on Facebook, Instagram, X, and YouTube (handle: `@thechangevoice`).
+- Follow The Change Voice on Facebook, Instagram, and YouTube (`thechangevoice`), and on X.
 - Share the campaigns with credit.
 
 ## How it was made
 
-A static single-page website hosted on GitHub Pages, with anchor navigation and a responsive layout.
+A static website hosted on GitHub Pages: a home page with anchor navigation and a responsive layout, a light and dark theme toggle, and one HTML page per blog post. The mailing-list form sends sign-ups to a Google Apps Script. Likes and comments on posts use [Giscus](https://giscus.app) (GitHub Discussions), so commenting needs a GitHub account. Post images are in `images/`.
 
 ## License
 
 - **Content:** the written content and graphics created by Kart Production are licensed under [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/). Credit "The Change Voice by Kart Production", link to the original page, don't change it, and don't use it commercially.
-- **Code, names, and logos:** the website code is all rights reserved. The names and logos The Change Voice, 2020, 20Twenty & Beyond, SAVE, WAR, and Kart Production may not be used for other campaigns or groups without written permission.
+- **Code, names, and logos:** the website code is all rights reserved. The names and logos The Change Voice, "2020, 20Twenty & Beyond", SAVE, WAR, Kart Production, and Kasign may not be used for other campaigns or groups without written permission.
 
 See [LICENSE](LICENSE) for the full terms.
 

@@ -1,10 +1,20 @@
 <!DOCTYPE html>
-<!-- © 2026 Kart Production. Content: CC BY-NC-ND 4.0. Code: all rights reserved. Official site: https://kartproduction.github.io/thechangevoice/ -->
+<!-- © 2019–2026 Kart Production. Content: CC BY-NC-ND 4.0. Code: all rights reserved. Official site: https://kartproduction.github.io/thechangevoice/ -->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Change Voice</title>
+<meta name="description" content="The Change Voice is a youth-driven advocacy hub for informed voting, a sustainable planet, and equality. A project of Kart Production.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Change Voice">
+<meta property="og:description" content="A voice for the change we haven't made yet.">
+<meta property="og:url" content="https://kartproduction.github.io/thechangevoice/">
+<meta property="og:image" content="https://kartproduction.github.io/thechangevoice/images/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%232a4b8d'/%3E%3Ctext x='50' y='72' font-size='64' font-weight='800' text-anchor='middle' font-family='Arial,sans-serif' fill='%23f5f1e6'%3ETC%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#f5f1e6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131210" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Barlow+Semi+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
@@ -16,8 +26,8 @@
     --blue:#2a4b8d;   /* elections */
     --green:#3f6b3c;  /* environment */
     --magenta:#b8285e;/* equality */
+    --header-h:72px;
     box-sizing:border-box;
-    padding-top: env(safe-area-inset-top, 0px);
     padding-bottom: env(safe-area-inset-bottom, 0px);
   }
   @media (prefers-color-scheme: dark){
@@ -39,7 +49,7 @@
     --magenta:#ea88ae;
   }
   *{box-sizing:inherit; margin:0; padding:0;}
-  html{scroll-padding-top: env(safe-area-inset-top, 0px); background:var(--paper);}
+  html{scroll-padding-top: calc(var(--header-h) + env(safe-area-inset-top, 0px)); background:var(--paper);}
   body{
     background:var(--paper); color:var(--ink);
     font-family:'Newsreader', Georgia, 'Times New Roman', serif;
@@ -54,7 +64,7 @@
   .wrap{max-width:920px; margin:0 auto; padding:0 28px;}
 
   header.top{
-    position:sticky; top:0; z-index:20; background:var(--paper);
+    position:sticky; top:0; z-index:20; background:var(--paper); padding-top:env(safe-area-inset-top, 0px);
     border-bottom:1px solid rgba(21,19,15,0.15);
   }
   header.top .inner{
@@ -167,7 +177,7 @@
   @media (prefers-reduced-motion: reduce){ * { scroll-behavior:auto !important; } }
 </style>
 <meta name="author" content="Kart Production">
-<meta name="copyright" content="© 2026 Kart Production">
+<meta name="copyright" content="© 2019–2026 Kart Production">
 <link rel="canonical" href="https://kartproduction.github.io/thechangevoice/">
 <link rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
 </head>
@@ -180,7 +190,7 @@
     <nav class="menu" id="siteNav">
       <a href="#top">Home</a>
       <a href="https://kartproduction.github.io/kart/">Kart Production</a>
-      <a href="#projects">The Change Voice</a>
+      <a href="#projects">Projects</a>
       <a href="#blog">Blog</a>
       <a href="#about">About</a>
       <a href="#join">Contact</a>
@@ -192,7 +202,7 @@
 <section class="hero" id="top">
   <p class="kicker"><span class="b">Elections</span><span class="g">Environment</span><span class="m">Equality</span></p>
   <h1>A voice for the change we haven't made yet.</h1>
-  <p>The Change Voice runs four youth-driven projects, each built around one thing worth raising your voice for: who we vote for, the planet we live on, and the people we owe respect.</p>
+  <p>The Change Voice runs youth-driven campaigns, each built around one thing worth raising your voice for: who we vote for, the planet we live on, and the people we owe respect.</p>
   <div class="ctas">
     <a class="btn solid" href="#projects">See the projects</a>
     <a class="btn" href="#join">Join the mailing list</a>
@@ -201,7 +211,7 @@
 
 <section class="projects" id="projects">
   <div class="wrap">
-    <h2>Four projects, one mission</h2>
+    <h2>Three pillars, one mission</h2>
     <p>Independent efforts, run by young organizers, aimed at the same goal — a more informed, more sustainable, more equal country.</p>
 
     <div class="plank blue">
@@ -236,7 +246,7 @@
 <section class="projects" id="blog" style="padding-top:56px;">
   <div class="wrap">
     <h2>From the blog</h2>
-    <p>One feed for all four projects — Elections, SAVE, and WAR.</p>
+    <p>One feed for all our campaigns — Elections, SAVE, and WAR.</p>
 
     <!--
       To add a new post: copy one .plank block below, edit the tag/title/
@@ -276,11 +286,11 @@
   <div class="wrap">
     <div>
       <h2>Get in touch</h2>
-      <p style="max-width:34ch; margin-top:10px;">Questions, press, or want to get involved with one of the four projects? Reach us by email at <a href="mailto:khadanacharya@gmail.com">khadanacharya@gmail.com</a> or on social media.</p>
+      <p style="max-width:34ch; margin-top:10px;">Questions, press, or want to get involved with one of our campaigns? Reach us by email at <a href="mailto:khadanacharya@gmail.com">khadanacharya@gmail.com</a> or on social media.</p>
     </div>
     <form class="mail" id="subscribeForm">
       <label for="email" style="position:absolute; left:-9999px;">Email address</label>
-      <input id="email" name="email" type="email" placeholder="you@email.com" required>
+      <input id="email" name="email" type="email" autocomplete="email" placeholder="you@email.com" required>
       <!-- honeypot for spam bots -->
       <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
       <button type="submit">Subscribe</button>
@@ -293,9 +303,9 @@
   <div class="links">
     <a href="https://www.facebook.com/thechangevoice">Facebook</a>
     <a href="https://www.instagram.com/thechangevoice/">Instagram</a>
-    <a href="https://x.com/khadanacharya">Twitter</a>
+    <a href="https://x.com/khadanacharya">X</a>
     <a href="https://www.youtube.com/@thechangevoice">YouTube</a>
-    <a href="https://kartproduction.wixsite.com/kart">Kart Production</a>
+    <a href="https://kartproduction.github.io/kart/">Kart Production</a>
   </div>
   <small>&copy; <span class="yr" data-start="2019">2019–2026</span> The Change Voice, a Kart Production project. Content licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license noopener">CC BY-NC-ND 4.0</a>: share with credit, no changes, no commercial use.</small>
 </footer>
@@ -337,7 +347,7 @@
     applyThemeLabel();
   });
 
-  // Paste your Google Apps Script Web App URL between the quotes below
+  // Mailing-list sign-ups are sent to this Google Apps Script web app
   var SUBSCRIBE_URL = 'https://script.google.com/macros/s/AKfycbzcE6Y_d3CBKC0NHmpIrqKrsg2p6Q_O4VrbnkFqZcjp60i--j27GZfwYhBIxTKshpE9ng/exec';
 
   var subForm = document.getElementById('subscribeForm');

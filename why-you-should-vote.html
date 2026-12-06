@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- © 2026 Kart Production. Content: CC BY-NC-ND 4.0. Code: all rights reserved. Official site: https://kartproduction.github.io/thechangevoice/ -->
+<!-- © 2019–2026 Kart Production. Content: CC BY-NC-ND 4.0. Code: all rights reserved. Official site: https://kartproduction.github.io/thechangevoice/ -->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -17,8 +17,8 @@
     --blue:#2a4b8d;   /* elections */
     --green:#3f6b3c;  /* environment */
     --magenta:#b8285e;/* equality */
+    --header-h:72px;
     box-sizing:border-box;
-    padding-top: env(safe-area-inset-top, 0px);
     padding-bottom: env(safe-area-inset-bottom, 0px);
   }
   @media (prefers-color-scheme: dark){
@@ -40,7 +40,7 @@
     --magenta:#ea88ae;
   }
   *{box-sizing:inherit; margin:0; padding:0;}
-  html{scroll-padding-top: env(safe-area-inset-top, 0px); background:var(--paper);}
+  html{scroll-padding-top: calc(var(--header-h) + env(safe-area-inset-top, 0px)); background:var(--paper);}
   body{
     background:var(--paper); color:var(--ink);
     font-family:'Newsreader', Georgia, 'Times New Roman', serif;
@@ -55,7 +55,7 @@
   .wrap{max-width:920px; margin:0 auto; padding:0 28px;}
 
   header.top{
-    position:sticky; top:0; z-index:20; background:var(--paper);
+    position:sticky; top:0; z-index:20; background:var(--paper); padding-top:env(safe-area-inset-top, 0px);
     border-bottom:1px solid rgba(21,19,15,0.15);
   }
   header.top .inner{
@@ -190,8 +190,18 @@
   .share a:focus-visible, .share button:focus-visible{ outline:3px solid var(--blue); outline-offset:2px; }
 </style>
 <meta name="author" content="Kart Production">
-<meta name="copyright" content="© 2026 Kart Production">
+<meta name="copyright" content="© 2019–2026 Kart Production">
 <link rel="canonical" href="https://kartproduction.github.io/thechangevoice/why-you-should-vote.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Importance of Voting and Making Your Voice Heard | The Change Voice">
+<meta property="og:description" content="As a former refugee, now a citizen of the United States, Khada N. Acharya urges everyone to register, get informed, and vote.">
+<meta property="og:url" content="https://kartproduction.github.io/thechangevoice/why-you-should-vote.html">
+<meta property="og:image" content="https://kartproduction.github.io/thechangevoice/images/why-you-should-vote.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%232a4b8d'/%3E%3Ctext x='50' y='72' font-size='64' font-weight='800' text-anchor='middle' font-family='Arial,sans-serif' fill='%23f5f1e6'%3ETC%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#f5f1e6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131210" media="(prefers-color-scheme: dark)">
+
 <link rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
 </head>
 <body>
@@ -203,7 +213,7 @@
     <nav class="menu" id="siteNav">
       <a href="index.html">Home</a>
       <a href="https://kartproduction.github.io/kart/">Kart Production</a>
-      <a href="index.html#projects">The Change Voice</a>
+      <a href="index.html#projects">Projects</a>
       <a href="index.html#blog">Blog</a>
       <a href="index.html#about">About</a>
       <a href="index.html#join">Contact</a>
@@ -217,11 +227,11 @@
   <h1>The Importance of Voting and Making Your Voice Heard</h1>
   <div class="meta">Khada N. Acharya · Feb 21, 2020 · 2 min read</div>
 
-  <p>As a former refugee, now a citizen of the United States, I have the privilege and duty of electing a president who influencing public policy. Participation in the political process affects our communities and nation today and in the future. I urge many citizens to be active citizens by registering and then regularly exercising their right to vote.</p>
+  <p>As a former refugee, now a citizen of the United States, I have the privilege and duty of electing a president who influences public policy. Participation in the political process affects our communities and nation today and in the future. I urge many citizens to be active citizens by registering and then regularly exercising their right to vote.</p>
 
-  <p>I also urge many citizens to spend the time needed to become informed about the issues and candidates that they will be considered as votes. I urge them by making videos about candidate visions and why they should vote that candidate and that candidate might be you. I know Trump is doing better, but we need the better candidate. The candidate that follows the rule of law. I know Trump is doing good at what he fought for it. Whether Trump is doing good or bad, he is the president and might be in 2020 unless we the people vote him out. I cannot tell Trump is bad, but people who vote him are also not bad, but we the teens are bad that we did not vote for the last election. This 2020 election, I am sure teens will vote more and that vote might go to you. Let's hope that. Lastly, I urge citizens to seek out and then uphold leaders who will act with integrity and are wise, good, and honest. As a first-time voter in Presidential Election, I am seeking to vote someone who has similar ideas as mine. Ideas about climate change, health care, minimum wages and many. Can you please tell me what are your visions of a better America and the reason why you are voting for your candidates ? Note in mind that one vote might make it different. One Vote might take out Trump and make your president. Or your candidate might be Trump and your vote might make him president once again.</p>
+  <p>I also urge many citizens to spend the time needed to become informed about the issues and candidates that they will be considered as votes. I urge them by making videos about candidate visions and why they should vote that candidate and that candidate might be you. I know Trump is doing better, but we need the better candidate. The candidate that follows the rule of law. I know Trump is doing good at what he fought for it. Whether Trump is doing good or bad, he is the president and might be in 2020 unless we the people vote him out. I cannot tell Trump is bad, but people who vote for him are also not bad, but we the teens are bad that we did not vote for the last election. This 2020 election, I am sure teens will vote more and that vote might go to you. Let's hope that. Lastly, I urge citizens to seek out and then uphold leaders who will act with integrity and are wise, good, and honest. As a first-time voter in Presidential Election, I am seeking to vote someone who has similar ideas as mine. Ideas about climate change, health care, minimum wages, and more. Can you please tell me what are your visions of a better America and the reason why you are voting for your candidates? Keep in mind that one vote might make a difference. One vote might take out Trump and make your president. Or your candidate might be Trump and your vote might make him president once again.</p>
 
-  <figure><img src="images/why-you-should-vote.png" alt="Voting graphic" onerror="this.parentNode.style.display='none'"></figure>
+  <figure><img src="images/why-you-should-vote.png" width="911" height="696" alt="Illustration of a ballot being dropped into a blue ballot box, with the words 'every vote counts' on its base." onerror="this.parentNode.style.display='none'"></figure>
 
   <!-- ===== Share, like and comment ===== -->
   <section class="engage" aria-label="Share, like and comment">
@@ -233,9 +243,11 @@
       <button type="button" id="shareCopy">Copy link</button>
     </div>
 
+    <div id="likeBlock">
     <h2>Like &amp; comment</h2>
     <p class="note">Tap 👍 to like this post and join the conversation below. Commenting needs a free GitHub account.</p>
     <div id="comments"></div>
+    </div>
   </section>
 
   <a class="btn back" href="index.html#blog">&larr; Back to the blog</a>
@@ -245,9 +257,9 @@
   <div class="links">
     <a href="https://www.facebook.com/thechangevoice">Facebook</a>
     <a href="https://www.instagram.com/thechangevoice/">Instagram</a>
-    <a href="https://x.com/khadanacharya">Twitter</a>
+    <a href="https://x.com/khadanacharya">X</a>
     <a href="https://www.youtube.com/@thechangevoice">YouTube</a>
-    <a href="https://kartproduction.wixsite.com/kart">Kart Production</a>
+    <a href="https://kartproduction.github.io/kart/">Kart Production</a>
   </div>
   <small>&copy; <span class="yr" data-start="2019">2019–2026</span> The Change Voice, a Kart Production project. Content licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license noopener">CC BY-NC-ND 4.0</a>: share with credit, no changes, no commercial use.</small>
 </footer>
@@ -293,7 +305,7 @@
   });
   document.getElementById('shareX').addEventListener('click', function(e){
     e.preventDefault();
-    openShare('https://twitter.com/intent/tweet?url=' + encodeURIComponent(pageUrl) + '&text=' + encodeURIComponent(pageTitle));
+    openShare('https://x.com/intent/tweet?url=' + encodeURIComponent(pageUrl) + '&text=' + encodeURIComponent(pageTitle));
   });
   document.getElementById('shareWa').addEventListener('click', function(e){
     e.preventDefault();
@@ -320,13 +332,20 @@
     if(!frame) return;
     frame.contentWindow.postMessage({ giscus: { setConfig: { theme: giscusTheme() } } }, 'https://giscus.app');
   }
+  // Paste the two IDs from https://giscus.app (repo kartproduction/thechangevoice) to turn on likes and comments
+  var GISCUS_REPO_ID = 'R_kgDOU-ZLBQ';
+  var GISCUS_CATEGORY_ID = 'PASTE_CATEGORY_ID_FROM_GISCUS';
   (function loadGiscus(){
+    if (/^PASTE_/.test(GISCUS_REPO_ID) || /^PASTE_/.test(GISCUS_CATEGORY_ID)) {
+      document.getElementById('likeBlock').hidden = true;
+      return;
+    }
     var s = document.createElement('script');
     s.src = 'https://giscus.app/client.js';
     s.setAttribute('data-repo', 'kartproduction/thechangevoice');
-    s.setAttribute('data-repo-id', 'PASTE_REPO_ID_FROM_GISCUS');
+    s.setAttribute('data-repo-id', GISCUS_REPO_ID);
     s.setAttribute('data-category', 'General');
-    s.setAttribute('data-category-id', 'PASTE_CATEGORY_ID_FROM_GISCUS');
+    s.setAttribute('data-category-id', GISCUS_CATEGORY_ID);
     s.setAttribute('data-mapping', 'pathname');
     s.setAttribute('data-strict', '0');
     s.setAttribute('data-reactions-enabled', '1');

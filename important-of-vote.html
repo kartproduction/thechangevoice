@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- © 2026 Kart Production. Content: CC BY-NC-ND 4.0. Code: all rights reserved. Official site: https://kartproduction.github.io/thechangevoice/ -->
+<!-- © 2019–2026 Kart Production. Content: CC BY-NC-ND 4.0. Code: all rights reserved. Official site: https://kartproduction.github.io/thechangevoice/ -->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -17,8 +17,8 @@
     --blue:#2a4b8d;   /* elections */
     --green:#3f6b3c;  /* environment */
     --magenta:#b8285e;/* equality */
+    --header-h:72px;
     box-sizing:border-box;
-    padding-top: env(safe-area-inset-top, 0px);
     padding-bottom: env(safe-area-inset-bottom, 0px);
   }
   @media (prefers-color-scheme: dark){
@@ -40,7 +40,7 @@
     --magenta:#ea88ae;
   }
   *{box-sizing:inherit; margin:0; padding:0;}
-  html{scroll-padding-top: env(safe-area-inset-top, 0px); background:var(--paper);}
+  html{scroll-padding-top: calc(var(--header-h) + env(safe-area-inset-top, 0px)); background:var(--paper);}
   body{
     background:var(--paper); color:var(--ink);
     font-family:'Newsreader', Georgia, 'Times New Roman', serif;
@@ -55,7 +55,7 @@
   .wrap{max-width:920px; margin:0 auto; padding:0 28px;}
 
   header.top{
-    position:sticky; top:0; z-index:20; background:var(--paper);
+    position:sticky; top:0; z-index:20; background:var(--paper); padding-top:env(safe-area-inset-top, 0px);
     border-bottom:1px solid rgba(21,19,15,0.15);
   }
   header.top .inner{
@@ -191,8 +191,18 @@
   .share a:focus-visible, .share button:focus-visible{ outline:3px solid var(--blue); outline-offset:2px; }
 </style>
 <meta name="author" content="Kart Production">
-<meta name="copyright" content="© 2026 Kart Production">
+<meta name="copyright" content="© 2019–2026 Kart Production">
 <link rel="canonical" href="https://kartproduction.github.io/thechangevoice/important-of-vote.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Importance of Voting in a Democratic Society | The Change Voice">
+<meta property="og:description" content="Not voting equals giving up your voice. Khada N. Acharya on taxes, local elections, and why every vote counts.">
+<meta property="og:url" content="https://kartproduction.github.io/thechangevoice/important-of-vote.html">
+<meta property="og:image" content="https://kartproduction.github.io/thechangevoice/images/important-of-vote.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%232a4b8d'/%3E%3Ctext x='50' y='72' font-size='64' font-weight='800' text-anchor='middle' font-family='Arial,sans-serif' fill='%23f5f1e6'%3ETC%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#f5f1e6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131210" media="(prefers-color-scheme: dark)">
+
 <link rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
 </head>
 <body>
@@ -204,7 +214,7 @@
     <nav class="menu" id="siteNav">
       <a href="index.html">Home</a>
       <a href="https://kartproduction.github.io/kart/">Kart Production</a>
-      <a href="index.html#projects">The Change Voice</a>
+      <a href="index.html#projects">Projects</a>
       <a href="index.html#blog">Blog</a>
       <a href="index.html#about">About</a>
       <a href="index.html#join">Contact</a>
@@ -218,16 +228,16 @@
   <h1>The Importance of Voting in a Democratic Society</h1>
   <div class="meta">Khada N. Acharya · Jan 1, 2019 · 1 min read</div>
 
-  <h2 class="pt">Not Voting equal to giving your Voice</h2>
+  <h2 class="pt">Not Voting Means Giving Up Your Voice</h2>
   <p>All of the elections are decided by "We the people", who go out and vote for someone who has similar agendas. You should take some time and learn about the candidates who are running for the office, even if it is local elections. If you do not vote, someone will vote and make the decision for you. Not only that, agendas you are fighting for will be in jeopardy. Your power is in your vote, so vote.</p>
 
-  <h2 class="pt">It's your money, not politicians</h2>
-  <p>We all pay taxes. Yes, you all pay taxes but do not know how your taxes money is being used? Most of you have no ideas where the taxes money is going? By voting, you have the chance to know how your taxes money is being used, such as funding for healthcare, education and so on.</p>
+  <h2 class="pt">It's Your Money, Not the Politicians'</h2>
+  <p>We all pay taxes. Yes, you all pay taxes but do not know how your tax money is being used? Most of you have no idea where the tax money is going? By voting, you have the chance to know how your tax money is being used, such as funding for healthcare, education and so on.</p>
 
-  <h2 class="pt">Vote is equal to an Opportunity for Change</h2>
+  <h2 class="pt">A Vote Is an Opportunity for Change</h2>
   <p>If you all want to make a good impact, voting gives you all the chance to make a good impact. Vote the candidates that help your community, state and the nation for the good of "We the people". Make your voice heard by voting. Let's vote for every election. Let's VOTE.</p>
 
-  <figure><img src="images/important-of-vote.png" alt="Voting graphic" onerror="this.parentNode.style.display='none'"></figure>
+  <figure><img src="images/important-of-vote.png" width="867" height="612" alt="Illustration of six people with raised arms under a speech bubble that reads 'we the people vote'." onerror="this.parentNode.style.display='none'"></figure>
 
   <!-- ===== Share, like and comment ===== -->
   <section class="engage" aria-label="Share, like and comment">
@@ -239,9 +249,11 @@
       <button type="button" id="shareCopy">Copy link</button>
     </div>
 
+    <div id="likeBlock">
     <h2>Like &amp; comment</h2>
     <p class="note">Tap 👍 to like this post and join the conversation below. Commenting needs a free GitHub account.</p>
     <div id="comments"></div>
+    </div>
   </section>
 
   <a class="btn back" href="index.html#blog">&larr; Back to the blog</a>
@@ -251,9 +263,9 @@
   <div class="links">
     <a href="https://www.facebook.com/thechangevoice">Facebook</a>
     <a href="https://www.instagram.com/thechangevoice/">Instagram</a>
-    <a href="https://x.com/khadanacharya">Twitter</a>
+    <a href="https://x.com/khadanacharya">X</a>
     <a href="https://www.youtube.com/@thechangevoice">YouTube</a>
-    <a href="https://kartproduction.wixsite.com/kart">Kart Production</a>
+    <a href="https://kartproduction.github.io/kart/">Kart Production</a>
   </div>
   <small>&copy; <span class="yr" data-start="2019">2019–2026</span> The Change Voice, a Kart Production project. Content licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license noopener">CC BY-NC-ND 4.0</a>: share with credit, no changes, no commercial use.</small>
 </footer>
@@ -299,7 +311,7 @@
   });
   document.getElementById('shareX').addEventListener('click', function(e){
     e.preventDefault();
-    openShare('https://twitter.com/intent/tweet?url=' + encodeURIComponent(pageUrl) + '&text=' + encodeURIComponent(pageTitle));
+    openShare('https://x.com/intent/tweet?url=' + encodeURIComponent(pageUrl) + '&text=' + encodeURIComponent(pageTitle));
   });
   document.getElementById('shareWa').addEventListener('click', function(e){
     e.preventDefault();
@@ -326,13 +338,20 @@
     if(!frame) return;
     frame.contentWindow.postMessage({ giscus: { setConfig: { theme: giscusTheme() } } }, 'https://giscus.app');
   }
+  // Paste the two IDs from https://giscus.app (repo kartproduction/thechangevoice) to turn on likes and comments
+  var GISCUS_REPO_ID = 'R_kgDOU-ZLBQ';
+  var GISCUS_CATEGORY_ID = 'PASTE_CATEGORY_ID_FROM_GISCUS';
   (function loadGiscus(){
+    if (/^PASTE_/.test(GISCUS_REPO_ID) || /^PASTE_/.test(GISCUS_CATEGORY_ID)) {
+      document.getElementById('likeBlock').hidden = true;
+      return;
+    }
     var s = document.createElement('script');
     s.src = 'https://giscus.app/client.js';
     s.setAttribute('data-repo', 'kartproduction/thechangevoice');
-    s.setAttribute('data-repo-id', 'PASTE_REPO_ID_FROM_GISCUS');
+    s.setAttribute('data-repo-id', GISCUS_REPO_ID);
     s.setAttribute('data-category', 'General');
-    s.setAttribute('data-category-id', 'PASTE_CATEGORY_ID_FROM_GISCUS');
+    s.setAttribute('data-category-id', GISCUS_CATEGORY_ID);
     s.setAttribute('data-mapping', 'pathname');
     s.setAttribute('data-strict', '0');
     s.setAttribute('data-reactions-enabled', '1');
