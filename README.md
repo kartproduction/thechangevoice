@@ -24,7 +24,7 @@ A home page with these sections, plus a separate page for each blog post:
 
 - **Home:** the mission and an introduction
 - **Projects:** each campaign explained
-- **Blog:** writing on voting and civic life, with share buttons and (once Giscus is set up) likes and comments on each post
+- **Blog:** writing on voting and civic life, plus five short 2020 candidate videos (Donald J. Trump, Kamala D. Harris, Cory A. Booker, Tulsi Gabbard and Julian Castro, first posted in early 2019), each on its own page with share buttons and likes and comments
 - **About:** the community of young organizers behind it
 - **Contact:** email, and a mailing list you can join
 - **Kart Production:** a link to the parent studio
@@ -37,7 +37,7 @@ A home page with these sections, plus a separate page for each blog post:
 
 ## How it was made
 
-A static website hosted on GitHub Pages: a home page with anchor navigation and a responsive layout, a light and dark theme toggle, and one HTML page per blog post. The mailing-list form sends sign-ups to a Google Apps Script. Likes and comments on posts use [Giscus](https://giscus.app) (GitHub Discussions), so commenting needs a GitHub account. Post images are in `images/`.
+A static website hosted on GitHub Pages: a home page with anchor navigation and a responsive layout, a light and dark theme toggle, and one HTML page per blog post. The mailing-list form sends sign-ups to a Google Apps Script. Likes and comments on posts use [Giscus](https://giscus.app) (GitHub Discussions), so commenting needs a GitHub account. Post images are in `images/` and the candidate videos are in `videos/`.
 
 ## License
 
